@@ -1,0 +1,17 @@
+/* Mentions légales et confidentialité : une page de texte, à part de l'app (qui, elle, bloque le défilement) */
+@font-face { font-family: "Instrument Sans"; src: url("../vendor/fonts/InstrumentSans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: #0c0d10; font: 17px/1.55 "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 680px; margin: 0 auto; overflow-wrap: anywhere;
+  padding: calc(20px + env(safe-area-inset-top, 0px)) calc(20px + env(safe-area-inset-right, 0px)) calc(48px + env(safe-area-inset-bottom, 0px)) calc(20px + env(safe-area-inset-left, 0px)); }
+nav { display: flex; justify-content: space-between; gap: 16px; }
+nav a { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; text-decoration: none; }
+a { color: #2443e0; }
+h1 { margin: 24px 0 8px; font-size: 40px; font-weight: 600; letter-spacing: -.04em; line-height: 1.05; }
+h2 { margin: 48px 0 8px; font-size: 28px; font-weight: 600; letter-spacing: -.03em; line-height: 1.15; }
+h3 { margin: 28px 0 4px; font-size: 19px; font-weight: 600; letter-spacing: -.01em; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+.date { color: #686b73; font-size: 15px; }
